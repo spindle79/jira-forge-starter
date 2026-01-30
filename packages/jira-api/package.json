@@ -1,0 +1,38 @@
+{
+  "name": "@jira-starter/jira-api",
+  "version": "0.0.0",
+  "private": true,
+  "description": "JIRA API client with React hooks for JIRA starter framework",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:unit": "vitest run",
+    "type-check": "tsc --noEmit",
+    "clean": "rm -rf dist coverage"
+  },
+  "dependencies": {
+    "@jira-starter/types": "workspace:*",
+    "@jira-starter/utils": "workspace:*",
+    "@jira-starter/forge-utils": "workspace:*",
+    "@forge/api": "^4.0.0",
+    "@tanstack/react-query": "^5.62.0"
+  },
+  "peerDependencies": {
+    "react": "^19.0.0"
+  },
+  "devDependencies": {
+    "@jira-starter/config-typescript": "workspace:*",
+    "@jira-starter/config-vitest": "workspace:*",
+    "@testing-library/react": "^16.1.0",
+    "@types/node": "^20.0.0",
+    "@types/react": "^19.0.11",
+    "react": "^19.0.0",
+    "typescript": "^5.7.3",
+    "vitest": "^3.0.7"
+  }
+}

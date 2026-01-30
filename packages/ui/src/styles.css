@@ -1,0 +1,11 @@
+/**
+ * Shared styles for UI components
+ * Import this in your app: import '@jira-starter/ui/styles';
+ */
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Import Atlaskit CSS Reset for consistency */
+@import '@atlaskit/css-reset';

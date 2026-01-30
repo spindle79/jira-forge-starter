@@ -1,0 +1,13 @@
+{
+  "name": "@jira-starter/config-tailwind",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Shared Tailwind CSS configurations for JIRA starter framework",
+  "main": "index.js",
+  "files": [
+    "index.js"
+  ],
+  "devDependencies": {
+    "tailwindcss": "^4.1.0"
+  }
+}
