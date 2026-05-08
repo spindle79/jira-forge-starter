@@ -7,6 +7,31 @@ Production-ready TypeScript monorepo for building Atlassian Forge apps for JIRA 
 [![Forge](https://img.shields.io/badge/Forge-4.x-blue.svg)](https://developer.atlassian.com/platform/forge/)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 
+> **At a glance** — A Turborepo + pnpm monorepo for shipping Atlassian Forge apps to Jira Cloud. Comes with two example apps (`my-first-app`, `letter-picker`), a stack of shared packages (`@jira-starter/jira-api`, `ui`, `forge-utils`, `utils`, `types`, `config`), and an **AI-first developer workflow** (`.skills/`, `.ai/` context, slash commands like `/create-forge-app` and `/add-app-feature`).
+>
+> **What this repo demonstrates**
+>
+> - **Forge done right** — ID placeholders, manifest patterns, deploy/tunnel/install scripts, and a working issue-panel example you can deploy in minutes
+> - **Monorepo discipline** — shared `@jira-starter/*` packages so multiple apps don't reimplement Jira API calls, storage helpers, validation, or UI
+> - **AI-assisted development as a first-class concern** — slash-command skills (`/create-forge-app`, `/add-app-feature`) backed by detailed workflow guides, so AI agents and humans follow the same patterns
+> - **Type-safe Jira API access** — strict TS + Result-pattern error handling against the Jira REST API
+> - **Quality-first DX** — Husky + commitlint + lint-staged, Vitest, ESLint 9, Prettier, no `any` types
+>
+> **Quickstart**
+>
+> ```bash
+> pnpm install
+> nvm use                                  # Node 22.12 for Forge
+> forge login
+> cd apps/my-first-app && forge register   # populates manifest.yml app id
+> forge deploy
+> forge install --site your-site.atlassian.net
+> ```
+>
+> See **[GETTING-STARTED.md](GETTING-STARTED.md)** for the full walkthrough.
+
+---
+
 ## Features
 
 - 🚀 **Production Ready** - Battle-tested patterns and best practices

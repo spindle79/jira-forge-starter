@@ -41,3 +41,6 @@ yarn-error.log*
 # Temporary files
 .tmp/
 tmp/
+
+# Local Claude / AI agent settings (per-machine, not portable)
+.claude/settings.local.json

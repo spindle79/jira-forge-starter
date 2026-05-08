@@ -1,0 +1,23 @@
+{
+  "name": "letter-picker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A Jira Forge app with a custom dropdown to select letters and display dynamic content",
+  "main": "src/index.ts",
+  "scripts": {
+    "deploy": "forge deploy --no-verify",
+    "tunnel": "forge tunnel",
+    "logs": "forge logs --tail",
+    "install-jira": "forge install --site your-site.atlassian.net"
+  },
+  "dependencies": {
+    "@forge/api": "^4.0.0",
+    "@forge/bridge": "^3.0.0",
+    "@forge/react": "^10.3.3",
+    "react": "^18.2.0"
+  },
+  "devDependencies": {
+    "@forge/cli": "^10.0.0",
+    "typescript": "^5.7.3"
+  }
+}

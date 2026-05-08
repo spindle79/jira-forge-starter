@@ -16,6 +16,8 @@ Skills are structured instructions that guide AI assistants through complex, mul
 
 | Skill | Description | Use When |
 |-------|-------------|----------|
+| [`create-forge-app`](#create-forge-app) | Create new Forge app from scratch | Starting a new JIRA app project |
+| [`add-app-feature`](#add-app-feature) | Add features to existing Forge app | Extending app with new modules/capabilities |
 | [`add-forge-module`](#add-forge-module) | Create new Forge module | Adding issue panel, global page, etc. |
 | [`add-component`](#add-component) | Create React component | Building new UI component |
 | [`add-resolver`](#add-resolver) | Create Forge resolver | Adding backend function |
@@ -56,6 +58,103 @@ Some skills accept arguments to customize behavior:
 ```
 
 ## Skill Details
+
+### create-forge-app
+
+**Purpose**: Create a complete new Forge app from scratch with all necessary files and configuration
+
+**Usage**:
+```
+/create-forge-app <app-name>
+```
+
+Or natural language:
+```
+Create a new Forge app called "analytics-tracker" with an issue panel and global page
+```
+
+**Parameters**:
+- `app-name` - Name for the app (kebab-case)
+- `modules` - Modules to include (issue-panel, global-page, etc.)
+- `features` - Framework features to integrate
+
+**Example**:
+```
+/create-forge-app time-tracker
+```
+
+**What It Does**:
+1. Asks clarifying questions (modules, permissions, features)
+2. Creates directory structure in `apps/<app-name>/`
+3. Generates `manifest.yml` with requested modules
+4. Creates backend resolver functions in `src/index.ts`
+5. Sets up Custom UI frontend(s) with Vite
+6. Configures package.json and build scripts
+7. Creates comprehensive README
+8. Provides deployment instructions
+
+**Features You Can Request**:
+- JIRA API integration (`useIssue`, `useProject` hooks)
+- Atlassian Design System components
+- TanStack Query for data fetching
+- Forge Storage integration
+- External API calls
+- Webhooks and scheduled jobs
+
+**References**:
+- [Workflow: Creating a Forge App](../.ai/workflows/creating-forge-app.md)
+- [Forge Guide](../.ai/forge-guide.md)
+
+---
+
+### add-app-feature
+
+**Purpose**: Add new features or modules to an existing Forge app
+
+**Usage**:
+```
+/add-app-feature <feature-name> to <app-name>
+```
+
+Or natural language:
+```
+Add a webhook to my analytics-tracker app
+Add JIRA API integration to my-first-app
+Add a global page to the time-tracker app
+```
+
+**Feature Types**:
+- **New Modules**: issue-panel, global-page, project-page, admin-page, webtrigger, trigger
+- **Integrations**: JIRA API, UI components, utilities
+- **Capabilities**: Storage, external APIs, scheduled jobs
+
+**Example**:
+```
+/add-app-feature webhook to time-tracker
+```
+
+**What It Does**:
+1. Verifies app exists
+2. Asks clarifying questions based on feature type
+3. Updates `manifest.yml` (if needed)
+4. Adds resolver functions to `src/index.ts`
+5. Creates frontend (for UI modules)
+6. Updates package.json dependencies
+7. Updates README documentation
+8. Provides testing instructions
+
+**Common Feature Additions**:
+- Add webhook for external integrations
+- Add scheduled job for periodic tasks
+- Add storage for persisting data
+- Add new UI module (panel, page)
+- Add framework integrations
+
+**References**:
+- [Forge Guide](../.ai/forge-guide.md)
+- [Workflow: Adding a Forge Module](../.ai/workflows/adding-forge-module.md)
+
+---
 
 ### add-forge-module
 

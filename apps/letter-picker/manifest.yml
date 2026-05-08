@@ -1,0 +1,27 @@
+app:
+  # Run `forge register` from this directory to populate this id with your own.
+  id: ari:cloud:ecosystem::app/[PLACEHOLDER]
+  runtime:
+    name: nodejs22.x
+
+modules:
+  jira:issuePanel:
+    - key: letter-picker-panel
+      resource: panel-resource
+      resolver:
+        function: panel-resolver
+      render: native
+      title: Letter Picker
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+  function:
+    - key: panel-resolver
+      handler: index.panelResolver
+
+resources:
+  - key: panel-resource
+    path: src/frontend/index.tsx
+
+permissions:
+  scopes:
+    - read:jira-work
+    - storage:app

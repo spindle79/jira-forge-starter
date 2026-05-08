@@ -1,0 +1,11 @@
+diff --git a/dist/watch.d.ts b/dist/watch.d.ts
+index c5137b27a61c1f155be9fde738d18cb527716076..eab78bdd6b40efd1564965d76f82939ec870f3f6 100644
+--- a/dist/watch.d.ts
++++ b/dist/watch.d.ts
+@@ -25,5 +25,5 @@ import type { FieldPath, FieldValues, WatchProps } from './types';
+  * />
+  * ```
+  */
+-export declare const Watch: <TFieldValues extends FieldValues = FieldValues, const TFieldName extends FieldPath<TFieldValues> | FieldPath<TFieldValues>[] | readonly FieldPath<TFieldValues>[] | undefined = undefined, TContext = any, TTransformedValues = TFieldValues, TComputeValue = undefined>(props: WatchProps<TFieldName, TFieldValues, TContext, TTransformedValues, TComputeValue>) => import("react").ReactNode | import("react").ReactNode[];
++export declare const Watch: <TFieldValues extends FieldValues = FieldValues, TFieldName extends FieldPath<TFieldValues> | FieldPath<TFieldValues>[] | readonly FieldPath<TFieldValues>[] | undefined = undefined, TContext = any, TTransformedValues = TFieldValues, TComputeValue = undefined>(props: WatchProps<TFieldName, TFieldValues, TContext, TTransformedValues, TComputeValue>) => import("react").ReactNode | import("react").ReactNode[];
+ //# sourceMappingURL=watch.d.ts.map

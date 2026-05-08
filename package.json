@@ -39,5 +39,10 @@
     "**/*.{json,md,yaml,yml}": [
       "prettier --write"
     ]
+  },
+  "pnpm": {
+    "patchedDependencies": {
+      "react-hook-form@7.71.1": "patches/react-hook-form@7.71.1.patch"
+    }
   }
 }

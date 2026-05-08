@@ -1,0 +1,25 @@
+app:
+  id: ari:cloud:ecosystem::app/[PLACEHOLDER]
+
+modules:
+  jira:issuePanel:
+    - key: my-first-panel
+      resource: panel-resource
+      resolver:
+        function: panel-resolver
+      render: native
+      title: My First Panel
+      icon: https://developer.atlassian.com/platform/forge/images/icons/issue-panel-icon.svg
+
+function:
+  - key: panel-resolver
+    handler: index.panelResolver
+
+resources:
+  - key: panel-resource
+    path: src/frontend/index.tsx
+
+permissions:
+  scopes:
+    - read:jira-work
+    - storage:app
